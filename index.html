@@ -5,29 +5,32 @@
     <title>Переучет 228</title>
     <style>
         body { 
-            font-family: 'Courier New', Courier, monospace; 
+            font-family: -apple-system, sans-serif; 
             margin: 0; padding: 10px; 
-            background: #0a0a0a; 
-            color: #ff3333; 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1554151228-14d9def656a4?q=80&w=2000&auto=format&fit=crop') no-repeat center center fixed; 
+            background-size: cover;
+            color: #000; 
         }
         .header { 
             position: sticky; top: 0; 
-            background: #1a0000; 
+            background: rgba(255, 255, 255, 0.7); 
+            backdrop-filter: blur(15px);
             padding: 15px; 
-            box-shadow: 0 0 15px rgba(255, 0, 0, 0.4); 
-            z-index: 100; border-radius: 8px; margin-bottom: 15px; 
-            border: 1px solid #440000;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+            z-index: 100; border-radius: 12px; margin-bottom: 15px; 
         }
         .controls { display: flex; gap: 5px; margin-top: 10px; flex-wrap: wrap; }
-        button { padding: 8px 10px; border-radius: 4px; border: 1px solid #ff3333; cursor: pointer; background: #000; color: #ff3333; font-size: 13px; text-transform: uppercase; }
-        button:hover { background: #ff3333; color: #000; }
-        table { width: 100%; border-collapse: collapse; background: #111; border: 1px solid #330000; }
-        th, td { padding: 10px; border: 1px solid #330000; font-size: 14px; color: #ff9999; }
-        th { background: #220000; color: #ff3333; }
-        tr.match { background-color: rgba(0, 255, 0, 0.1) !important; }
-        tr.diff { background-color: rgba(255, 0, 0, 0.2) !important; }
-        tr.reserve { background-color: rgba(0, 100, 255, 0.2) !important; }
-        input.fact-input { width: 60px; padding: 5px; background: #000; color: #ff3333; border: 1px solid #ff3333; border-radius: 4px; text-align: center; }
+        button { padding: 8px 10px; border-radius: 6px; border: none; cursor: pointer; background: rgba(0,0,0,0.7); color: #fff; font-size: 13px; font-weight: bold; }
+        .filter-btn { background: rgba(0,0,0,0.3); }
+        table { width: 100%; border-collapse: collapse; background: rgba(255, 255, 255, 0.6); backdrop-filter: blur(10px); border-radius: 12px; overflow: hidden; }
+        th, td { padding: 12px; border-bottom: 1px solid rgba(0,0,0,0.1); font-size: 14px; color: #000; }
+        th { background: rgba(255, 255, 255, 0.8); }
+        tr.match { background-color: rgba(40, 167, 69, 0.4) !important; }
+        tr.diff { background-color: rgba(220, 53, 69, 0.4) !important; }
+        tr.reserve { background-color: rgba(0, 123, 255, 0.4) !important; }
+        input.fact-input { width: 60px; padding: 6px; background: rgba(255,255,255,0.7); color: #000; border: 1px solid rgba(0,0,0,0.2); border-radius: 4px; text-align: center; font-weight: bold; }
+        .btn-sm { font-size: 11px; padding: 4px 8px; background: rgba(0,0,0,0.7); color: #fff; }
+        input#search { background: rgba(255,255,255,0.7); color: #000; border: 1px solid rgba(0,0,0,0.2); }
     </style>
 </head>
 <body>
